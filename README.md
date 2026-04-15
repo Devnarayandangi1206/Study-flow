@@ -35,7 +35,7 @@ Scheduler handles notifications
 SMTP handles email alerts
 ⚙️ Installation & Setup
 1️⃣ Clone Repository
-git clone https://github.com/your-username/studyflow.git
+git clone https://github.com/Devnarayandangi1206/studyflow.git
 cd studyflow
 2️⃣ Create Virtual Environment
 python -m venv venv
